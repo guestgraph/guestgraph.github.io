@@ -19,7 +19,6 @@ updates:
     # Family pins move with the resync, never with Dependabot: conventions/PINS.md, Dependabot.
     ignore:
       - dependency-name: "@robertblust/design"
-      - dependency-name: "@companygraph/mcp-server"
       - dependency-name: "@companygraph/meta-model"
     schedule:
       interval: "weekly"
