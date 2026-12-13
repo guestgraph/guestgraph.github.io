@@ -25,7 +25,7 @@
     "pin:check": "node pin-check.mjs"
   },
   "devDependencies": {
-    "@robertblust/design": "github:robertblust/design#v0.165.0",
+    "@robertblust/design": "github:robertblust/design#v0.166.0",
     "pdf-lib": "^1.17.1",
     "playwright": "^1.65.2",
     "yaml": "^2.8.1"
