@@ -1,5 +1,5 @@
 {
-  "commit": "8430302a80e3e37505612c14f2c13c2c3af38ba0",
+  "commit": "be2b035a8e9d8d561c04e79dd72b5a2d875871c3",
   "core": "0.71.0",
   "root": "GuestGraph",
   "rootId": "01a0d2e2-f788-788d-ac26-56e9ef94fdd2",
@@ -15950,6 +15950,26 @@
       "path": "model/stored-items/chat-size.md"
     },
     {
+      "id": "01a27565-87d5-7251-bafc-8d018e9895de",
+      "address": "stored-items/chat-success",
+      "type": "stored-item",
+      "name": "chat-success",
+      "tagline": "Whether the visitor turned off the green success path on a flow's diagram.",
+      "fields": {
+        "id": "01a27565-87d5-7251-bafc-8d018e9895de",
+        "source": "Local",
+        "mechanism": "local-storage",
+        "necessity": "optional",
+        "duration": "Until the visitor clears it",
+        "surfaces": [
+          "chat.guestgraph.io chat"
+        ]
+      },
+      "sections": [],
+      "owner": null,
+      "path": "model/stored-items/chat-success.md"
+    },
+    {
       "id": "01a108de-2f51-7c49-8857-96a3ade6db33",
       "address": "stored-items/lang",
       "type": "stored-item",
@@ -22571,6 +22591,18 @@
       "from": "01a1bfd6-a446-7c0d-b1cf-c63ba2409d52",
       "to": "01a0d2e2-f788-7d70-903e-402e3f765e65",
       "via": "source",
+      "attrs": {}
+    },
+    {
+      "from": "01a27565-87d5-7251-bafc-8d018e9895de",
+      "to": "01a0d2e2-f788-7d70-903e-402e3f765e65",
+      "via": "source",
+      "attrs": {}
+    },
+    {
+      "from": "01a27565-87d5-7251-bafc-8d018e9895de",
+      "to": "01a0d44e-8da8-71f1-b1c7-f56d11bb8dee",
+      "via": "surfaces",
       "attrs": {}
     }
   ],
