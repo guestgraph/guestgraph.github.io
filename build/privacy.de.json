@@ -110,5 +110,9 @@
   {
     "en": "That the reader signs in to id.blust.ch, only when they choose to sign in with GitHub, and, while that account is not yet linked, the access token of that sign-in, with which the link check asks GitHub for the account's email addresses",
     "de": "Jede Anmeldung bei id.blust.ch, für die Sie GitHub wählen; ausserdem, solange Ihr GitHub-Konto noch nicht verknüpft ist, das Zugriffstoken einer solchen Anmeldung, mit dem die Verknüpfungsprüfung bei GitHub die E-Mail-Adressen des Kontos abfragt"
+  },
+  {
+    "en": "Whether the visitor turned off the green success path on a flow's diagram",
+    "de": "Ob Sie den grünen Erfolgspfad im Diagramm eines Ablaufs ausgeschaltet haben"
   }
 ]
